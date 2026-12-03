@@ -1,5 +1,6 @@
 // Copyright 2024 yangzheng20003 (@yangzheng20003)
 // SPDX-License-Identifier: GPL-2.0-or-later
+// Modified for pengjiang/lucky65-v3 on 2026-12-03. Support both QMK user EEPROM interfaces for RGB presets.
 
 #include "rgb_record.h"
 

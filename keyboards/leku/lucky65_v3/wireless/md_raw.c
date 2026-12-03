@@ -1,5 +1,6 @@
 // Copyright 2024 QMK
 // SPDX-License-Identifier: GPL-2.0-or-later
+// Modified for pengjiang/lucky65-v3 on 2026-12-03. Forward Raw HID through the linker wrapper on both QMK bases.
 
 #if RAW_ENABLE
 

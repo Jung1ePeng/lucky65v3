@@ -1,5 +1,6 @@
 // Copyright 2024 sdk66 (@sdk66)
 // SPDX-License-Identifier: GPL-2.0-or-later
+// Modified for pengjiang/lucky65-v3 on 2026-12-03. Add the battery status bar, suppress Ctrl charging indicators, and adapt to upstream QMK.
 
 #include QMK_KEYBOARD_H
 #ifndef EECONFIG_USER_DATABLOCK

@@ -1,5 +1,6 @@
 // Copyright 2024 Su (@isuua)
 // SPDX-License-Identifier: GPL-2.0-or-later
+// Modified for pengjiang/lucky65-v3 on 2026-12-03. Use the current GPIO API for low-power entry and wake.
 
 #include "quantum.h"
 #include "wireless.h"

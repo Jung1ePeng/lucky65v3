@@ -1,5 +1,6 @@
 // Copyright 2024 JoyLee (@itarze)
 // SPDX-License-Identifier: GPL-2.0-or-later
+// Modified for pengjiang/lucky65-v3 on 2026-12-03. Include the standard header that declares NULL.
 
 #include "rgb_matrix.h"
 #include <stddef.h>

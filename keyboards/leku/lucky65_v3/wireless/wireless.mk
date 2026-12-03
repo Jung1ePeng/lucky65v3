@@ -1,3 +1,5 @@
+# Modified for pengjiang/lucky65-v3 on 2026-12-03. Use the board-local path and wrap Raw HID without source-line dependencies.
+
 WIRELESS_ENABLE ?= yes
 WIRELESS_DIR = $(TOP_DIR)/keyboards/leku/lucky65_v3/wireless
 

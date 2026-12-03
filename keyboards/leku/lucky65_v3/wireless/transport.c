@@ -1,5 +1,6 @@
 // Copyright 2024 Su (@isuua)
 // SPDX-License-Identifier: GPL-2.0-or-later
+// Modified for pengjiang/lucky65-v3 on 2026-12-03. Adapt USB protocol state and send valid release reports on transport changes.
 
 #include "quantum.h"
 #include "module.h"

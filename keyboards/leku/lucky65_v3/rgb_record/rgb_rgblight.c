@@ -1,5 +1,6 @@
 // Copyright 2024 SDK (@sdk66)
 // SPDX-License-Identifier: GPL-2.0-or-later
+// Modified for pengjiang/lucky65-v3 on 2026-12-03. Replace decorative lighting with a fixed battery status bar.
 
 #include "rgb_rgblight.h"
 

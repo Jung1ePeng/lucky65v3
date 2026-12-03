@@ -1,3 +1,5 @@
+// Modified for pengjiang/lucky65-v3 on 2026-12-03. Set the vendor-default connected idle timeout to 60 minutes.
+
 #include QMK_KEYBOARD_H
 
 #include "quantum.h"

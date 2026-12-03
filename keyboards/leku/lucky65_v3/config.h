@@ -1,5 +1,6 @@
 // Copyright 2024 sdk66 (@sdk66)
 // SPDX-License-Identifier: GPL-2.0-or-later
+// Modified for pengjiang/lucky65-v3 on 2026-12-03. Set the board sleep timeout and adapt UART and RGB storage settings.
 
 #pragma once
 

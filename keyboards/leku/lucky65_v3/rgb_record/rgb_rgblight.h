@@ -1,3 +1,5 @@
+// Modified for pengjiang/lucky65-v3 on 2026-12-03. Declare the battery status bar renderer.
+
 #pragma once
 #include QMK_KEYBOARD_H
 

@@ -1,3 +1,5 @@
+// Modified for pengjiang/lucky65-v3 on 2026-12-03. Use the current GPIO API for wireless mode and wake pins.
+
 #include "wls.h"
 #include "usb_main.h"
 

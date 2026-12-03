@@ -1,5 +1,6 @@
 // Copyright 2024 sdk66 (@sdk66)
 // SPDX-License-Identifier: GPL-2.0-or-later
+// Modified for pengjiang/lucky65-v3 on 2026-12-03. Use RGB Matrix keycodes and remove the old side light shortcut.
 
 #include QMK_KEYBOARD_H
 #include "rgb_record/rgb_record.h"
